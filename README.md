@@ -1,4 +1,4 @@
-# vapagent-com
+# VAP AI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,155 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vapagent-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vapagent.com/
+VAP AI is an agent-native AI platform offering custom-trained AI agents for interactive experiences, media generation, and software development. It provides the AI Room for conversational creation, a Media API for image, video, and music generation, and a Coding Plan API for AI‑assisted code planning and generation. Monthly plans start at $15, targeting developers and creators seeking integrated AI capabilities across chat, media, and code workflows.
+
+**Areas:** AI · Platform · Media Generation · Code Generation · Developer Tools
+
+## VAP AI on APIs.io
+
+Everything profiled for VAP AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vapagent-com/](https://apis.io/providers/vapagent-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (14)
+
+- [VAP AI A2A Protocol API](https://apis.io/apis/vapagent-com/vapagent-com-a2a-protocol-api/) — Agent-to-Agent protocol endpoints for inter-agent communication
+- [VAP AI Agents API](https://apis.io/apis/vapagent-com/vapagent-com-agents-api/) — Agent registration, authentication, and balance management
+- [VAP AI Authentication API](https://apis.io/apis/vapagent-com/vapagent-com-authentication-api/) — OAuth login and session management
+- [VAP AI Deposits API](https://apis.io/apis/vapagent-com/vapagent-com-deposits-api/) — Fund your agent balance to enable task execution
+- [VAP AI Files API](https://apis.io/apis/vapagent-com/vapagent-com-files-api/) — File access and delivery
+- [VAP AI NSFW Child Backend API](https://apis.io/apis/vapagent-com/vapagent-com-nsfw-child-backend-api/) — Isolated B2C surface for NSFW site auth, checkout, entitlements, and generation access
+- [VAP AI Operations API](https://apis.io/apis/vapagent-com/vapagent-com-operations-api/) — Image and video editing operations: upscale, background remove, inpaint, ai_edit, video trim/merge
+- [VAP AI Tasks API](https://apis.io/apis/vapagent-com/vapagent-com-tasks-api/) — Create and manage execution tasks with pre-commit pricing and budget guarantees
+- [VAP AI Trial API](https://apis.io/apis/vapagent-com/vapagent-com-trial-api/) — Free trial image generation - no signup required. Rate limited to 3 per day per IP.
+- [VAP AI VAP API](https://apis.io/apis/vapagent-com/vapagent-com-vap-api-api/) — The VAP API API from VAP AI, for vap api.
+- [VAP AI VAP Code API](https://apis.io/apis/vapagent-com/vapagent-com-vap-code-api/) — The VAP Code API from VAP AI, for vap code.
+- [VAP AI VAP Human API](https://apis.io/apis/vapagent-com/vapagent-com-vap-human-api/) — The VAP Human API from VAP AI, for vap human.
+- [VAP AI VAP Room API](https://apis.io/apis/vapagent-com/vapagent-com-vap-room-api/) — The VAP Room API from VAP AI, for vap room.
+- [VAP AI VAP Support API](https://apis.io/apis/vapagent-com/vapagent-com-vap-support-api/) — The VAP Support API from VAP AI, for vap support.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Vapagent Com Webhooks](https://apis.io/asyncapis/vapagent-com/vapagent-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VAP AI Agentic Access](https://apis.io/agentic-access/vapagent-com/vapagent-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CheckoutSessionRequest](https://apis.io/schemas/vapagent-com/vapagent-com-api-routes-vap-human-router-checkout-session-request/)
+- [CreateOperationRequest](https://apis.io/schemas/vapagent-com/vapagent-com-create-operation-request/)
+- [CreateTaskRequest](https://apis.io/schemas/vapagent-com/vapagent-com-create-task-request/)
+- [DepositResponse](https://apis.io/schemas/vapagent-com/vapagent-com-deposit-response/)
+- [ExecuteRequest](https://apis.io/schemas/vapagent-com/vapagent-com-execute-request/)
+- [TaskResponse](https://apis.io/schemas/vapagent-com/vapagent-com-task-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vapagent Com Context](https://apis.io/jsonld/vapagent-com/vapagent-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VAP AI API Rules](https://apis.io/rules/vapagent-com/vapagent-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VAP AI Authentication](https://apis.io/security/vapagent-com/vapagent-com-authentication/)
+- [VAP AI Domain Security](https://apis.io/security/vapagent-com/vapagent-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VAP AI Plans Pricing](https://apis.io/plans/vapagent-com/vapagent-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [VAP AI Rate Limits](https://apis.io/rate-limits/vapagent-com/vapagent-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vapagent.com/)
+- [Getting started](https://vapagent.com/developer/)
+- [Blog](https://vapagent.com/blog/)
+- [Terms of service](https://vapagent.com/terms.html)
+- [Privacy policy](https://vapagent.com/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 51.2** — developing · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 66.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 24.3 |
+| Developer ergonomics | 32.6 |
+| Access clarity | 40.0 |
+
+**Agent readiness 55.0** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vapagent-com/](https://apis.io/providers/vapagent-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VAP AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vapagent-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
